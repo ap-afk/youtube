@@ -1,0 +1,102 @@
+/* PAGE */
+.upload-page {
+  min-height: 100vh;
+  background: #0f0f0f;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* CARD */
+.upload-card {
+  width: 100%;
+  max-width: 420px;
+  background: #181818;
+  padding: 24px;
+  border-radius: 14px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.8);
+}
+
+/* TITLE */
+.upload-card h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 22px;
+}
+
+/* INPUTS */
+.upload-card input,
+.upload-card textarea,
+.upload-card select {
+  width: 100%;
+  background: #121212;
+  border: 1px solid #303030;
+  border-radius: 10px;
+  padding: 10px 12px;
+  color: #fff;
+  margin-bottom: 14px;
+  outline: none;
+  transition: border 0.2s ease;
+}
+
+.upload-card textarea {
+  resize: none;
+}
+
+.upload-card input:focus,
+.upload-card textarea:focus,
+.upload-card select:focus {
+  border-color: #ff0000;
+}
+
+/* FILE INPUT */
+.upload-card input[type="file"] {
+  padding: 8px;
+  background: #101010;
+  cursor: pointer;
+}
+
+/* SELECT */
+.upload-card select {
+  cursor: pointer;
+}
+
+/* BUTTON */
+.upload-card button {
+  width: 100%;
+  margin-top: 10px;
+  padding: 12px;
+  background: linear-gradient(135deg, #ff0000, #cc0000);
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.upload-card button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(255, 0, 0, 0.4);
+}
+
+.upload-card button:active {
+  transform: scale(0.98);
+}
+
+/* SMALL TEXT */
+.upload-note {
+  margin-top: 10px;
+  font-size: 13px;
+  color: #aaa;
+  text-align: center;
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+  .upload-card {
+    padding: 20px;
+  }
+}

@@ -1,0 +1,71 @@
+.create-channel-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #0f0f0f;
+}
+
+.create-channel-card {
+  width: 100%;
+  max-width: 400px;
+  background: #181818;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.7);
+}
+
+.create-channel-card h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* INPUTS */
+.create-channel-card input,
+.create-channel-card textarea {
+  width: 100%;
+  background: #121212;
+  border: 1px solid #303030;
+  border-radius: 8px;
+  padding: 10px;
+  color: #fff;
+  margin-bottom: 14px;
+  outline: none;
+  resize: none;
+}
+
+.create-channel-card input:focus,
+.create-channel-card textarea:focus {
+  border-color: #ff0000;
+}
+
+/* FILE INPUT */
+.file-label {
+  display: block;
+  font-size: 14px;
+  color: #aaa;
+  margin-bottom: 14px;
+  cursor: pointer;
+}
+
+.file-label input {
+  display: block;
+  margin-top: 6px;
+}
+
+/* BUTTON */
+.create-channel-card button {
+  width: 100%;
+  padding: 10px;
+  background: #ff0000;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.create-channel-card button:hover {
+  background: #e60000;
+}

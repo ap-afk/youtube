@@ -1,0 +1,53 @@
+.shorts {
+  height: 100vh;
+  background: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.short-video {
+  height: 100%;
+  max-width: 420px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.short-overlay {
+  position: absolute;
+  bottom: 80px;
+  left: 20px;
+  color: white;
+}
+
+.short-channel {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.short-channel img {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+}
+
+.short-nav {
+  position: absolute;
+  right: 20px;
+  bottom: 40%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.short-nav button {
+  background: rgba(255, 255, 255, 0.15);
+  border: none;
+  color: white;
+  font-size: 20px;
+  padding: 8px;
+  border-radius: 50%;
+  cursor: pointer;
+}
